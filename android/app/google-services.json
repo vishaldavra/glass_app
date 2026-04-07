@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "258733384104",
+    "project_id": "dharmanandan-glass-app",
+    "storage_bucket": "dharmanandan-glass-app.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:258733384104:android:e040938104f3a881ad7d9d",
+        "android_client_info": {
+          "package_name": "com.dharmanandan.glass.glass_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBbHn4DUJLAgi6SlFIxWO3mddqB8tvXqjU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
